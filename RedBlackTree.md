@@ -14,3 +14,9 @@ x.left=node
 x.coler = node.color
 node.color = RED
 ```
+ >           node                           x
+ >           / \                           /   \
+ >          T1   x         向左旋转        node T3
+ >              / \                       / \
+ >             T2 T3      - - - - - ->   T1 T2
+   
