@@ -5,4 +5,4 @@
 >* 添加2-节点，形成一个3-节点；
 >* 添加进3-节点，暂时形成一个4-节点,再进行变形处理；
 >* 新添加的节点开始永远是红色节点；
-![photo](/home/kanghailong/pictchers/p_001.png)
+>![photo](file:///home/kanghailong/pictchers/p_001.png)
