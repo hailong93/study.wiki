@@ -43,3 +43,5 @@
     x.color = node.color;
     node.color=RED;
 ```
+>* 添加一个元素的总流程：
+>![2-3树新加节点最复杂的流程](https://github.com/hailong93/study/blob/master/pichers/2-3intert-new-node.png)
