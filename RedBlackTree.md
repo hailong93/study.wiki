@@ -36,3 +36,10 @@
     node.left.color=BLACK;
     node.right.color=BLACK;
 ```
+>> **右旋转**：当向一个三节点的节点node的左侧x的左侧添加一个节点时，需要右旋转。代码如下：
+```java
+    node.left = T1;
+    x.right=node;
+    x.color = node.color;
+    node.color=RED;
+```
