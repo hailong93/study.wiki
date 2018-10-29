@@ -19,16 +19,20 @@
 >* 左旋转：
 >>当新添加的元素x比当前节点node还要大时，就要进行左旋转（**注意：左旋转不包含进行平衡的操作**）
 ```java
-node.right = x.left
-x.left=node
-x.coler = node.color
-node.color = RED
+    node.right = x.left
+    x.left=node
+    x.coler = node.color
+    node.color = RED
 ```
-
             node                           x
             / \                           /   \
            T1   x         向左旋转        node T3
                / \                       / \
               T2 T3      - - - - - ->   T1 T2
->* 右旋转：
-   
+>* 颜色翻转右旋转：
+>> **颜色翻转**：(flipcolors)当向一个三节点的节点的右侧添加一个节点时，此时中间的为黑色，两边的为红色，此时需要把中间的改为红色去做融合，两边的为黑色。代码如下：
+ ```java
+    node.color =RED;
+    node.left.color=BLACK;
+    node.right.color=BLACK;
+```
