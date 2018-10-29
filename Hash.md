@@ -16,3 +16,4 @@
     }
 ```
 * 其中int[26]freq 就是一个哈希表！每一个字符都和一个索引相对应。
+![solution387-hash](https://github.com/hailong93/study/blob/master/pichers/solution387-hash.png)
