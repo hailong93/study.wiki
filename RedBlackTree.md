@@ -51,3 +51,12 @@
 
 
 >>![2-3树新加节点最复杂的流程](https://github.com/hailong93/study/blob/master/pichers/redBlackAddNewNodeFlew.png)
+```java
+    ...
+    if(isRed(node.right) && !isRed(node.left))
+      node =lefRotate(node);//左旋转
+    if(!isRed(node.right) && isRed(node.left.left))
+      node =rightRotate(node);//右旋转
+    if(isRed(node.right) && isRed(node.left))
+      node =flipColors(node);//右旋转
+```
