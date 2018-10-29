@@ -30,7 +30,7 @@
                / \                       / \
               T2 T3      - - - - - ->   T1 T2
 >* 颜色翻转右旋转：
->> **颜色翻转**：(flipcolors)当向一个三节点的节点的右侧添加一个节点时，此时中间的为黑色，两边的为红色，此时需要把中间的改为红色去做融合，两边的为黑色。代码如下：
+>> **颜色反转**：(flipcolors)当向一个三节点的节点的右侧添加一个节点时，此时中间的为黑色，两边的为红色，此时需要把中间的改为红色去做融合，两边的为黑色。代码如下：
  ```java
     node.color =RED;
     node.left.color=BLACK;
@@ -44,4 +44,10 @@
     node.color=RED;
 ```
 >* 添加一个元素的总流程：
->![2-3树新加节点最复杂的流程](https://github.com/hailong93/study/blob/master/pichers/2-3intert-new-node.png)
+>>1. 左旋转
+>>2. 右旋转
+>>3. 颜色反转
+
+
+
+>>![2-3树新加节点最复杂的流程](https://github.com/hailong93/study/blob/master/pichers/redBlackAddNewNodeFlew.png)
