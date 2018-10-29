@@ -17,3 +17,6 @@
 ```
 * 其中int[26]freq 就是一个哈希表！每一个字符都和一个索引相对应。
 ![solution387-hash](https://github.com/hailong93/study/blob/master/pichers/solution387-hash.png)
+> 并且时间复杂度都是O(1)的查找操作。
+>
+> 其中f(ch) =ch -'a' 称为**哈希函数**，难点就是设计一个 “键”转换为“索引”的哈希函数。
