@@ -61,7 +61,7 @@
       node =flipColors(node);//右旋转
 ```
 >> 红黑树失去了平衡性，但是在统计方面性能更优，但在添加节点和删除节点，avl树更优。
->> 完整代码详见：
+>> 完整代码详见：![RBTree.java](https://github.com/hailong93/study/blob/master/redblacktree/RBTree.java)
 # 更多和红黑树的问题
 1. 红黑树中删除节点
 2. 本章实现红黑树是：左倾红黑树，也可以右倾红黑树。
