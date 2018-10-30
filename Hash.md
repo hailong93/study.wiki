@@ -68,4 +68,6 @@
 # java 中的hashCode
 # 哈希冲突的处理
 >* 链地址法(Separate Chaining)
-
+>
+![](https://github.com/hailong93/study/blob/master/pichers/separateChaining.png)
+![](https://github.com/hailong93/study/blob/master/pichers/separateChaining2.png)
