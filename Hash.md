@@ -71,3 +71,59 @@
 >
 ![](https://github.com/hailong93/study/blob/master/pichers/separateChaining.png)
 ![](https://github.com/hailong93/study/blob/master/pichers/separateChaining2.png)
+# 自己实现一个hash表
+**具体代码详见**：[.java]()
+# 自己实现hash表的时间复杂度分析
+> 假设总共有M个地址，如果放入哈希表的元素为N,平均来看
+> 
+> 则，如果每个地址是一个链表则：O(N/M)
+> 
+> 如果每个地址是平衡树：O(log(N/M))
+> 
+> * 问题：和静态数组一样，固定地址空间是不合理的，需要resize。
+> * 解决：
+>> 平均每个地址承载的元素多过一定程度。即扩容。
+>
+>> N/M >= upperTol
+>
+>> 平均每个地址承载的元素少过一定程度，即缩容。
+>
+>> N/M < lowerTol
+>
+>> **具体代码详见**：[.java]()
+>
+> * 使用动态后的时间复杂读分析：
+>>* 扩容：
+>
+>>> 均摊复杂度分析，对于哈希表来说，元素数从N增加到upperTol * N是，地址空间才会增倍。平均复杂度为O(1),每个操作在O(lowerTol) ~ O(upperTol)
+>
+>>* 缩容：同理
+## 更为复杂的动态空间处理方法
+>* 问题描述：
+>
+>> 前面代码中在扩容时，只是简单的扩成原来的2倍，此时就不再是素数，相应的hash冲突就会增多。
+>
+>* 解决方案：
+>> 可以参照下图所列举的数字：
+>
+>![HashUperTolScientificData](https://github.com/hailong93/study/blob/master/pichers/HashUperTolScientificData.png)
+>> **具体代码详见**：[.java]()
+## 哈希表的得失
+* 优势：
+
+> 时间复杂度：均摊复杂度为O(1)
+
+* 劣势
+> 失去了顺序性
+## 自己实现的哈希表中的bug
+>![MyHashTablesBug](https://github.com/hailong93/study/blob/master/pichers/MyHashTablesBug.png)
+# 更多解决has冲突的方法
+* 开放地址法open addressing
+> 封闭地址，不会共享一个地址。当遇到hash冲突时，会进行线性探测、平方探测、二次哈希等方法去找到合适的地址。下图为线性探测和平方探测：
+
+> ![OpenAddressingLinear](https://github.com/hailong93/study/blob/master/pichers/OpenAddressingLinear.png)
+
+> ![OpenAddressingSquare](https://github.com/hailong93/study/blob/master/pichers/OpenAddressingSquare.png)
+
+* 再哈希法Rehasing
+* Coalesced Hasing:综合了Seperate chaining 和 open addressing
