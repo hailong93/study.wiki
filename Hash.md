@@ -72,7 +72,7 @@
 ![](https://github.com/hailong93/study/blob/master/pichers/separateChaining.png)
 ![](https://github.com/hailong93/study/blob/master/pichers/separateChaining2.png)
 # 自己实现一个hash表
-**具体代码详见**：[.java]()
+**具体代码详见**：[HashTable1.java](https://github.com/hailong93/study/blob/master/HashTable/HashTable1.java)
 # 自己实现hash表的时间复杂度分析
 > 假设总共有M个地址，如果放入哈希表的元素为N,平均来看
 > 
@@ -90,7 +90,7 @@
 >
 >> N/M < lowerTol
 >
->> **具体代码详见**：[.java]()
+>> **具体代码详见**：[HashTable2.java](https://github.com/hailong93/study/blob/master/HashTable/HashTable2.java)
 >
 > * 使用动态后的时间复杂读分析：
 >>* 扩容：
@@ -107,7 +107,7 @@
 >> 可以参照下图所列举的数字：
 >
 >![HashUperTolScientificData](https://github.com/hailong93/study/blob/master/pichers/HashUperTolScientificData.png)
->> **具体代码详见**：[.java]()
+>> **具体代码详见**：[HashTable3.java](https://github.com/hailong93/study/blob/master/HashTable/HashTable3.java)
 ## 哈希表的得失
 * 优势：
 
