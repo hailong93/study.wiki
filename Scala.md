@@ -1,2 +1,3 @@
 [Method and Funcation](https://github.com/hailong93/study/wiki/ScalaMethodAndFunction)
+
 [Higher-order-function](https://github.com/hailong93/study/wiki/Higher-order-function)
