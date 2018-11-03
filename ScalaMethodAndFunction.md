@@ -96,3 +96,13 @@ def factorial(i: Int): Int = {
   函数主体
 }
 ```
+### 函数与方法的区别
+*函数本身可以当成一参数传递,而方法不能，只能把方法本身的返回值传进去*
+```scala
+ val f1=(a:Range)=>{
+   a.map(_*10)
+ }
+ def m1(f:Range=>IndexedSeq[Int])={
+   f(1 to 10)
+ }
+```
