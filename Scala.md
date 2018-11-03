@@ -1,1 +1,1 @@
-[Method and Funcation]()
+[Method and Funcation](https://github.com/hailong93/study/wiki/ScalaMethodAndFunction)
