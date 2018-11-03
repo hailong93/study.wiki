@@ -64,6 +64,18 @@ def option(args:Int*): Unit = {
     }
   }
 ```
+> 内置方法
+```scala
+def factorial(i: Int): Int = {
+    def fact(i: Int, accumulator: Int): Int = {
+      if (i <= 1)
+        accumulator
+      else
+        fact(i - 1, i * accumulator)
+    }
+    fact(i, 1)
+  }
+```
 ### 函数(fuanction)
 1. 定义
 * 不指定函数返回值类型
