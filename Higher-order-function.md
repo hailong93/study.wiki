@@ -54,14 +54,25 @@ val singal :PartialFunction[Int ,Int]={
 > 1. 对某些值现在还无法给出具体的操作（即需求还不明朗），也有可能存在几种处理方式（视乎具体的需求），我们可以先对需求明确的部分进行定义,然后根据具体情况补充对其他域的定义，比如 :
 
 ```scala
-   val new_singal:PartialFunction[Int,Int]=singal.orElse{
+   val new_singal1:PartialFunction[Int,Int]=singal.orElse{
       case x if x==0 => 0
     }
-   new_singal(0)  //0
+   new_singal1(0)  //0
 ```
 > 2. 对定义域进行一定的偏移
 ```scala
-   val new_singal:Function1[Int,Int]=singal.compose{
+   val new_singal2:Function1[Int,Int]=singal.compose{
       case x => x-1;
    }
+  singal2(2) //error
+```
+> 3. 可以用andThen将两个相关的偏函数串接起来
+```scala
+   val another_signal: PartialFunction[Int, Int] = {
+    case 0 =>  0
+    case x if x > 0 => x - 1
+    case x if x < 0 => x + 1
+  }
+  val all_signal= another_signal andThen singal
+  all_signal(5) //1
 ```
