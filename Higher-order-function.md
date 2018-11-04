@@ -41,3 +41,12 @@ trait PartialFunction[-A, +B] extends (A) ⇒ B
 > * 是一个一元函数，“-”符号作用于类型表示逆变，-A表明输入参数为A类型或A类型的父类，也就是说输入的参数应为A的子集，具有“部分”的含义。
 > * 函数有可能“偏”离了A定义域(Type)类型，而成为值域B, +表明可以是B或B的子类，具有“全部”的含义。
 
+* 代码示例
+```scala
+val singal :PartialFunction[Int ,Int]={
+    case x if x >1 =>1
+    case x if x < -1 => -1
+  }
+```
+> 讲解：
+>> 偏函数和其它函数一样，也定义了apply方法，apply方法会从匹配到的模式计算函数值。也添加了另外一个方法“def isDefinedAt(a: A):Boolean”，isDefinedAt方法决定了该方法的参数是否在给定的偏函数的定义域内，如果返回结果为true，表示在，否则不在。
