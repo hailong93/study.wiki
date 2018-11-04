@@ -12,3 +12,15 @@ object String {
   }
 }
 ```
+* 常用方法
+| Name | Academy | score | 
+|- | :-: | -: |
+| Harry Potter | Gryffindor| 90 | 
+| Hermione Granger | Gryffindor | 100 | 
+| Draco Malfoy | Slytherin | 90 |
+
+|Tables|Are|Cool|
+|:--|:--|
+| col 3 is | right-aligned | $1600 |
+| col 2 is | centered | $12 |
+| zebra stripes | are neat | $1 |
