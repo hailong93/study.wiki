@@ -22,4 +22,7 @@
     val strNil :List[String] ="scala"::( "array"::("list"::Nil))
     val intNil :List[Int]=1::(3::(4::Nil))
     val emptyNil:List[Nothing]=Nil
+val dim = (1 :: (2 :: (3 :: Nil))) ::
+          (4 :: (5 :: (6 :: Nil))) ::
+          (7 :: (8 :: (9 :: Nil))) :: Nil
 ```
