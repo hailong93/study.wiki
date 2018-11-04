@@ -84,3 +84,27 @@ var array4 = concat(array1,array2)
       print(a)
     }
 ```
+* 区间数组
+> 使用range() 方法来生成一个区间范围内的数组。range() 方法最后一个参数为步长，默认为 1
+```scala
+import Array._
+object Test {
+   def main(args: Array[String]) {
+      var myList1 = range(10, 20, 2)
+      var myList2 = range(10,20)
+
+      // 输出所有数组元素
+      for ( x <- myList1 ) {
+         print( " " + x )
+      }
+      println()
+      for ( x <- myList2 ) {
+         print( " " + x )
+      }
+   }
+}
+
+执行结果
+10 12 14 16 18
+10 11 12 13 14 15 16 17 18 19
+```
