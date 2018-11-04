@@ -76,6 +76,18 @@ def factorial(i: Int): Int = {
     fact(i, 1)
   }
 ```
+> 指定参数名称
+```scala
+object Test {
+   def main(args: Array[String]) {
+        printInt(b=5, a=7);//Value of a :  7   Value of b :  5
+   }
+   def printInt( a:Int, b:Int ) = {
+      println("Value of a : " + a );
+      println("Value of b : " + b );
+   }
+}
+```
 ### 函数(fuanction)
 1. 定义
 * 不指定函数返回值类型
