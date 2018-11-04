@@ -16,6 +16,7 @@
   val a = m2 _;
   println(a.apply(1,3,6))
 ```
+> 这种一个下划线代表全部参数列表的表达式的另一种用途，就是把它当作转换def为函数值的方式。
 > 也可以传入部分参数
 ```scala
   def m2(x:Int,y:Int,z:Int):Int={
