@@ -2,4 +2,6 @@
 
 [Higher-order-function](https://github.com/hailong93/study/wiki/Scala-Higher-order-function)
 
-[String](https://github.com/hailong93/study/wiki/Scala-String)
+[Scala-String](https://github.com/hailong93/study/wiki/Scala-String)
+
+[Scala-Array](https://github.com/hailong93/study/wiki/Scala-Array)
