@@ -15,7 +15,7 @@ object String {
 * 常用方法
 
 | index | FunctionDesp |
-|- | :-: |
+|- |- |
 | 1 | char charAt(int index) 返回指定位置的字符|
 | 2 | int compareTo(Object o) 比较字符串与对象 |
 | 3 | int compareTo(String anotherString) 按字典顺序比较两个字符串 |
