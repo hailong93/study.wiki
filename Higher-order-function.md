@@ -59,3 +59,9 @@ val singal :PartialFunction[Int ,Int]={
     }
    new_singal(0)  //0
 ```
+> 2. 对定义域进行一定的偏移
+```scala
+   val new_singal:Function1[Int,Int]=singal.compose{
+      case x => x-1;
+   }
+```
