@@ -109,6 +109,9 @@ object Test {
 10 11 12 13 14 15 16 17 18 19
 ```
 * 常用方法
+
+| index | FunctionDesp |
+|- |- |
 |1  |  def concat[T]( xss: Array[T]* ): Array[T] 合并数组 |
 |2  |  def copy( src: AnyRef, srcPos: Int, dest: AnyRef, destPos: Int, length: Int ): Unit 复制一个数组到另一个数组上。相等于 Java's System.arraycopy(src, srcPos, dest, destPos, length)。 |
 |3  |  def empty[T]: Array[T] 返回长度为 0 的数组 |
