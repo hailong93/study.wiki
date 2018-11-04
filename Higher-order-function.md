@@ -16,3 +16,12 @@
   val a = m2 _;
   println(a.apply(1,3,6))
 ```
+> 也可以传入部分参数
+```scala
+  def m2(x:Int,y:Int,z:Int):Int={
+    x+y+z
+  }
+  //调用
+  val a = m2(1,_:Int,_:Int);
+  println(a(3,6))
+```
