@@ -54,8 +54,8 @@ val singal :PartialFunction[Int ,Int]={
 > 1. 对某些值现在还无法给出具体的操作（即需求还不明朗），也有可能存在几种处理方式（视乎具体的需求），我们可以先对需求明确的部分进行定义,然后根据具体情况补充对其他域的定义，比如 :
 
 ```scala
- val new_singal:PartialFunction[Int,Int]=singal.orElse{
-    case x if x==0 => 0
-  }
-new_singal(0)  //0
+   val new_singal:PartialFunction[Int,Int]=singal.orElse{
+      case x if x==0 => 0
+    }
+   new_singal(0)  //0
 ```
