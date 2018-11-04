@@ -5,3 +5,5 @@
 [Scala-String](https://github.com/hailong93/study/wiki/Scala-String)
 
 [Scala-Array](https://github.com/hailong93/study/wiki/Scala-Array)
+
+[Scala-Collection](https://github.com/hailong93/study/wiki/Scala-Collection)
