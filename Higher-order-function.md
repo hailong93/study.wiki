@@ -26,3 +26,10 @@
   val a = m2(1,_:Int,_:Int);
   println(a(3,6))
 ```
+## 偏函数
+* 定义：
+> 偏函数是指仅定义了输入参数的子集的函数
+> 在Scala中的偏函数是通过特质PartialFunction[-A, +B]来定义的，查看PatialFunction特质的API，可看到PatialFunction定义如下：
+```scala
+trait PartialFunction[-A, +B] extends (A) ⇒ B
+```
