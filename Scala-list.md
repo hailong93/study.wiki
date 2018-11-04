@@ -26,3 +26,26 @@ val dim = (1 :: (2 :: (3 :: Nil))) ::
           (4 :: (5 :: (6 :: Nil))) ::
           (7 :: (8 :: (9 :: Nil))) :: Nil
 ```
+* 基本操作
+> 1. head 返回列表第一个元素
+> 2. tail 返回一个列表，包含除了第一元素之外的其他元素
+> 3. isEmpty 在列表为空时返回true
+> 4. 连接链表。可以使用 ::: 运算符或 List.:::() 方法或 List.concat() 方法来连接两个或多个列表
+```scala
+   val site1 = "Runoob" :: ("Google" :: ("Baidu" :: Nil))
+      val site2 = "Facebook" :: ("Taobao" :: Nil)
+      // 使用 ::: 运算符
+      var fruit = site1 ::: site2
+      println( "site1 ::: site2 : " + fruit )  
+      // 使用 List.:::() 方法
+      fruit = site1.:::(site2)
+      println( "site1.:::(site2) : " + fruit )
+      // 使用 concat 方法
+      fruit = List.concat(site1, site2)
+      println( "List.concat(site1, site2) : " + fruit  )
+
+     代码执行结果：
+     site1 ::: site2 : List(Runoob, Google, Baidu, Facebook, Taobao)
+     site1.:::(site2) : List(Facebook, Taobao, Runoob, Google, Baidu)
+     List.concat(site1, site2) : List(Runoob, Google, Baidu, Facebook, Taobao)
+```
