@@ -13,14 +13,21 @@ object String {
 }
 ```
 * 常用方法
-| Name | Academy | score | 
-|- | :-: | -: |
-| Harry Potter | Gryffindor| 90 | 
-| Hermione Granger | Gryffindor | 100 | 
-| Draco Malfoy | Slytherin | 90 |
 
-|Tables|Are|Cool|
-|:--|:--|
-| col 3 is | right-aligned | $1600 |
-| col 2 is | centered | $12 |
-| zebra stripes | are neat | $1 |
+| index | FunctionDesp |
+|- | :-: |
+| 1 | char charAt(int index) 返回指定位置的字符|
+| 2 | int compareTo(Object o) 比较字符串与对象 |
+| 3 | int compareTo(String anotherString) 按字典顺序比较两个字符串 |
+| 4 | int compareToIgnoreCase(String str) 按字典顺序比较两个字符串，不考虑大小写|
+| 5 | String concat(String str) 将指定字符串连接到此字符串的结尾 |
+| 6 | boolean contentEquals(StringBuffer sb) 将此字符串与指定的 StringBuffer 比较。 |
+| 7 | static String copyValueOf(char[] data) 返回指定数组中表示该字符序列的 String|
+| 8 | int compareTo(Object o) 比较字符串与对象 |
+| 9 | int compareTo(String anotherString) 按字典顺序比较两个字符串 |
+| 10| char charAt(int index) 返回指定位置的字符|
+| 11| int compareTo(Object o) 比较字符串与对象 |
+| 12| int compareTo(String anotherString) 按字典顺序比较两个字符串 |
+| 13| char charAt(int index) 返回指定位置的字符|
+| 14| int compareTo(Object o) 比较字符串与对象 |
+| 15| int compareTo(String anotherString) 按字典顺序比较两个字符串 |
