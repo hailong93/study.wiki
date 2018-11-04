@@ -6,3 +6,20 @@
 > 不可变的：scala.collection.immutable
 
 > 可变的：scala.collection.mutable
+```scala
+ val strList:List[String]=List("scala","array","list")
+    val intList:List[Int]=List(1,3,5)
+    val emptyList:List[Nothing]=List();
+    val dim:List[List[Int]]=List(
+      List(1,2,3),
+      List(4,5,6),
+      List(7,8,9)
+    )
+```
+> 构造列表的两个基本
+单位是 Nil 和 ::,Nil 也可以表示为一个空列表。上面的例子可改写为
+```scala
+    val strNil :List[String] ="scala"::( "array"::("list"::Nil))
+    val intNil :List[Int]=1::(3::(4::Nil))
+    val emptyNil:List[Nothing]=Nil
+```
