@@ -48,5 +48,14 @@ val singal :PartialFunction[Int ,Int]={
     case x if x < -1 => -1
   }
 ```
-> 讲解：
->> 偏函数和其它函数一样，也定义了apply方法，apply方法会从匹配到的模式计算函数值。也添加了另外一个方法“def isDefinedAt(a: A):Boolean”，isDefinedAt方法决定了该方法的参数是否在给定的偏函数的定义域内，如果返回结果为true，表示在，否则不在。
+> 分析：
+>> 偏函数和其它函数一样，也定义了apply方法，apply方法会从匹配到的模式计算函数值。也添加了另外一个方法“def isDefinedAt(a: A):Boolean”，isDefinedAt方法决定了该方法的参数是否在给定的偏函数的定义域内，如果返回结果为true，表示在，否则不在。上面的例子中就没有处理1,0,-1的情况。
+* 应用场景
+> 1. 对某些值现在还无法给出具体的操作（即需求还不明朗），也有可能存在几种处理方式（视乎具体的需求），我们可以先对需求明确的部分进行定义,然后根据具体情况补充对其他域的定义，比如 :
+
+```scala
+ val new_singal:PartialFunction[Int,Int]=singal.orElse{
+    case x if x==0 => 0
+  }
+new_singal(0)  //0
+```
