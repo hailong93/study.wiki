@@ -88,6 +88,7 @@ object Test {
 ```
 * 常用方法
 
+| index | FunctionDesp |
 |- |- |
 | 1 | def +:(elem: A): List[A] 为列表预添加元素 |
 | 2 | def ::(x: A): List[A] 在列表开头添加元素 |
