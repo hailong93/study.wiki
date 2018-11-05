@@ -49,7 +49,7 @@ val dim = (1 :: (2 :: (3 :: Nil))) ::
      site1.:::(site2) : List(Facebook, Taobao, Runoob, Google, Baidu)
      List.concat(site1, site2) : List(Runoob, Google, Baidu, Facebook, Taobao)
 ```
-* 填充列表
+* 创建重复数量的元素列表
 > 可以使用 List.fill() 方法来创建一个指定重复数量的元素列表
 ```scala
 object Test {
@@ -63,5 +63,26 @@ object Test {
 }
 
 执行结果为：
+site : List(Runoob, Runoob, Runoob)
+num : List(2, 2, 2, 2, 2, 2, 2, 2, 2, 2)
+```
+* 通过给定的函数创建列表
+> List.tabulate() 方法是通过给定的函数来创建列表。
+> 方法的第一个参数为元素的数量，可以是二维的，第二个参数为指定的函数，我们通过指定的函数计算结果并返回值插入到列表中，起始值为 0
+```scala
+object Test {
+   def main(args: Array[String]) {
+      // 通过给定的函数创建 5 个元素
+      val squares = List.tabulate(6)(n => n * n)
+      println( "一维 : " + squares  )
 
+      // 创建二维列表
+      val mul = List.tabulate( 4,5 )( _ * _ )      
+      println( "多维 : " + mul  )
+   }
+}
+
+执行结果为：
+一维 : List(0, 1, 4, 9, 16, 25)
+多维 : List(List(0, 0, 0, 0, 0), List(0, 1, 2, 3, 4), List(0, 2, 4, 6, 8), List(0, 3, 6, 9, 12))
 ```
