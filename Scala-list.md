@@ -49,3 +49,19 @@ val dim = (1 :: (2 :: (3 :: Nil))) ::
      site1.:::(site2) : List(Facebook, Taobao, Runoob, Google, Baidu)
      List.concat(site1, site2) : List(Runoob, Google, Baidu, Facebook, Taobao)
 ```
+* 填充列表
+> 可以使用 List.fill() 方法来创建一个指定重复数量的元素列表
+```scala
+object Test {
+   def main(args: Array[String]) {
+      val site = List.fill(3)("Runoob") // 重复 Runoob 3次
+      println( "site : " + site  )
+
+      val num = List.fill(10)(2)         // 重复元素 2, 10 次
+      println( "num : " + num  )
+   }
+}
+
+执行结果为：
+
+```
