@@ -114,7 +114,7 @@ num1.intersect(num2) : Set(20, 9)
 * 常用方法
 
 | index | FunctionDesp |
-|*- |*- |
+|- |- |
 | 1 | def +(elem: A): Set[A] 为集合添加新元素，x并创建一个新的集合，除非元素已存在 |
 | 2 | def -(elem: A): Set[A] 移除集合中的元素，并创建一个新的集合 |
 | 3 | def contains(elem: A): Boolean 如果元素在集合中存在，返回 true，否则返回 false。 |
