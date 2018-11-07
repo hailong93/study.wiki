@@ -92,7 +92,7 @@ b.isEmpty: true
 * 常用方法
 
 | Index | FunctionDesp |
-|- ||- |
+|- |- |
 | 1 | def get: A     获取可选值 |
 | 2 | def isEmpty: Boolean     检测可选类型值是否为 None，是的话返回 true，否则返回 false |
 | 3 | def productArity: Int     返回元素个数， A(x_1, ..., x_k), 返回 k |
