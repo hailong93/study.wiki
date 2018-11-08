@@ -67,7 +67,7 @@ Java is scalable and cool
 | re? |	重复零次或一次 |
 | re{ n} |	重复n次 |
 | re{ n,} |  重复n次以上 |
-| re{ n, m}	重复n到m次 |
+| re{ n, m} |	重复n到m次 |
 | a|b	匹配 a 或者 b |
 | (re) | 匹配 re,并捕获文本到自动命名的组里 |
 | (?: re) |	匹配 re,不捕获匹配的文本，也不给此分组分配组号 |
