@@ -7,3 +7,5 @@
 [Scala-Array](https://github.com/hailong93/study/wiki/Scala-Array)
 
 [Scala-Collection](https://github.com/hailong93/study/wiki/Scala-Collection)
+
+[ScalaMatchCase](https://github.com/hailong93/study/wiki/ScalaMatchCase)
