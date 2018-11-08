@@ -1,4 +1,6 @@
 ## vScala 正则表达式
+* 简介
+> Scala 的正则表达式继承了 Java 的语法规则，Java 则大部分使用了 Perl 语言的规则。
 > Scala 通过 scala.util.matching 包中的 Regex 类来支持正则表达式。以下实例演示了使用正则表达式查找单词 Scala :
 ```scala
 import scala.util.matching.Regex
