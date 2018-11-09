@@ -9,3 +9,7 @@
 [Scala-Collection](https://github.com/hailong93/study/wiki/Scala-Collection)
 
 [ScalaMatchCase](https://github.com/hailong93/study/wiki/ScalaMatchCase)
+
+[Scala-regex](https://github.com/hailong93/study/wiki/Scala-regex)
+
+[Scala-exception](https://github.com/hailong93/study/wiki/Scala-exception)
