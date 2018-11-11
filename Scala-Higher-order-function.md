@@ -1,5 +1,17 @@
 ## 高阶函数
 * 定义
+> 将其他函数作为参数，或者其结果是函数的函数
+```scala
+    def apply(f:Int=>String,v:Int)={
+      f(v)
+    }
+    def layout(x:Int)={
+      x.toString
+    }
+    println(apply(layout,10))
+
+    //打印结果   10
+```
 
 
 
