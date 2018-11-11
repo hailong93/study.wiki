@@ -1,5 +1,5 @@
 # trait特质
-* 在创建的对象的时候可以动态的混入特质
+* 在创建的对象的时候可以动态的混入多个特质
 ```scala
 trait MyTrait {
   def hello(name:String)={
