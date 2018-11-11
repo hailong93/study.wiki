@@ -9,3 +9,11 @@
 * [Scala-tuple](https://github.com/hailong93/study/wiki/Scala-tuple)
 * [Scala-option](https://github.com/hailong93/study/wiki/Scala-option)
 * [Scala-Iterator](https://github.com/hailong93/study/wiki/Scala-Iterator)
+
+* 并行化集合
+> 获取
+```scala
+val list = List(1,23,4)
+val pl = list.par
+```
+> 使用并行化结合需要注意：fold agregate 等方法
