@@ -94,3 +94,16 @@ val singal :PartialFunction[Int ,Int]={
   val all_signal= another_signal andThen singal
   all_signal(5) //1
 ```
+## 柯里化
+* 定义：
+> 将原来接受两个参数的函数转变成新的接受一个参数的函数的过程，新的函数返回一个以原有第二个参数为参数的函数
+```scala
+   //定义一个方法
+    def m(x:Int,y:Int)=x+y;
+    //柯里化
+    def m1(x:Int)(y:Int)=x+y;
+    //演变过程
+    def m2(x:Int)=(y:Int)=>x+y;
+
+    println(m1(2)(3))
+```
